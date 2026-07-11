@@ -1,0 +1,34 @@
+
+COMPONENTS VARIANTS
+Variant A = calm premium / current
+Variant B = sharper sales-card / stronger conversion
+Variant C = editorial / distinctive baby-has-teeth 
+
+LandingHeroB
+Uses: v-chip, v-card, v-list, stronger conversion layout.
+
+LandingHeroC
+Uses: v-sheet, v-row, big editorial typography, asymmetrical flavor.
+
+SimpleContactFormB
+Uses: v-radio-group, v-window, stronger controlled form UX.
+
+SimpleContactFormC
+Uses: v-stepper, more deliberate high-value inquiry flow.
+
+HOW TO USE & TEST COMBINATIONS
+<template>
+  <main>
+    <LandingHeroB>
+      <SimpleContactFormC />
+    </LandingHeroB>
+  </main>
+</template>
+OR
+<template>
+  <main>
+    <LandingHeroC>
+      <SimpleContactFormB />
+    </LandingHeroC>
+  </main>
+</template>
